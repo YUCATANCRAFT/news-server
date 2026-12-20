@@ -3,7 +3,7 @@ Feliz primer día de YUCATANCRAFT 2!
 
 --------------------------------
 Cambios importantes!
-+ Encantamientos
+## Encantamientos
 - Los aldeanos de la profesión Librarian no ofreceran libros encantados.
 
 - La Mesa de Encantamiento ha sido removida.
@@ -14,10 +14,10 @@ Cambios importantes!
 
 - Los otros metodos de obtener libros encantados se mantienen (Estructuras, pesca, bartering, etc.)
 
-+ Nether
-- El Nether ahora es 1:1 al Overworld en lugar de 1:8
+## Nether
+- El Nether ahora es 1:1 al Overworld en lugar de 1:8.
 
-+ Social
+## Social
 - La player list (TAB) ha sido desabilitada.
 
 - Cuando un jugador se une a la partida y esta lejos tuyo aparecera como ''??? has joined the game''
