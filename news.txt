@@ -8,16 +8,18 @@ Cambios importantes!
 
 - La Mesa de Encantamiento ha sido removida.
 
-- La mesa de infusión (Infusion Table) funciona como su reemplazo. Para utilizarla coloca un libro sobre ella, coloca un item encantado y presiona click derecho con un encendedor para transferir los encantamientos del objeto hacia el libro. EL OBJETO OFRECIDO SERA DESTRUIDO.
+- La mesa de infusión (Infusion Table) funciona como su reemplazo. Para utilizarla coloca un libro sobre ella, coloca un item encantado y presiona click derecho con    un encendedor para transferir los encantamientos del objeto hacia el libro. EL OBJETO OFRECIDO SERA DESTRUIDO.
 
--Se pueden obtener algunos libros encantados mediante el Wandering Trader y las Wanderer's Mystery Box.
+- Se pueden obtener algunos libros encantados mediante el Wandering Trader y las Wanderer's Mystery Box.
 
--Los otros metodos de obtener libros encantados se mantienen (Estructuras, pesca, bartering, etc.)
+- Los otros metodos de obtener libros encantados se mantienen (Estructuras, pesca, bartering, etc.)
 
 + Nether
 - El Nether ahora es 1:1 al Overworld en lugar de 1:8
 
 + Social
 - La player list (TAB) ha sido desabilitada.
+
 - Cuando un jugador se une a la partida y esta lejos tuyo aparecera como ''??? has joined the game''
+
 - Hay objetos cuya función es hacerte invisible en la locator bar y para ocutar tu nametag.
