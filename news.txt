@@ -2,13 +2,13 @@
 Feliz primer día de YUCATANCRAFT 2!
 
 --------------------------------
-Cambios importantes!
+### ¡Cambios importantes!
 ## Encantamientos
 - Los aldeanos de la profesión Librarian no ofreceran libros encantados.
 
 - La Mesa de Encantamiento ha sido removida.
 
-- La mesa de infusión (Infusion Table) funciona como su reemplazo. Para utilizarla coloca un libro sobre ella, coloca un item encantado y presiona click derecho con    un encendedor para transferir los encantamientos del objeto hacia el libro. EL OBJETO OFRECIDO SERA DESTRUIDO.
+- La mesa de infusión (Infusion Table) funciona como su reemplazo. Para utilizarla coloca un libro sobre ella, despues un item encantado y presiona click derecho con un encendedor para transferir los encantamientos del objeto hacia el libro. EL OBJETO OFRECIDO SERA DESTRUIDO.
 
 - Se pueden obtener algunos libros encantados mediante el Wandering Trader y las Wanderer's Mystery Box.
 
