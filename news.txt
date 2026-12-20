@@ -1,12 +1,9 @@
 # §fTITLE
-
+---§r
 ## §fHEADER
 §fTEXT
-
+---§r
 ## §fEVENTS
 - §f1
 - §f2
-
-*§fGracias por jugar.*
-
-[Únete a nuestro Discord](https://discord.gg/tuenlace)
+---§r
