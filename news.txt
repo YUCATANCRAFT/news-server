@@ -1,12 +1,12 @@
-# TITLE
+# §fTITLE
 
-## HEADER
-TEXT
+## §fHEADER
+§fTEXT
 
-## EVENTS
-- 1
-- 2
+## §fEVENTS
+- §f1
+- §f2
 
-*Gracias por jugar.*
+*§fGracias por jugar.*
 
 [Únete a nuestro Discord](https://discord.gg/tuenlace)
