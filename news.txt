@@ -1,6 +1,6 @@
-# §fTITLE
-## §fHEADER
-§fTEXT
-## §fEVENTS
-- §f1
-- §f2
+#TITLE
+##HEADER
+TEXT
+##EVENTS
+-
+-
