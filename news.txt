@@ -1,0 +1,12 @@
+# TITLE
+
+## HEADER
+TEXT
+
+## EVENTS
+- 1
+- 2
+
+*Gracias por jugar.*
+
+[Únete a nuestro Discord](https://discord.gg/tuenlace)
