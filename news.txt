@@ -1,9 +1,6 @@
 # §fTITLE
----§r
 ## §fHEADER
 §fTEXT
----§r
 ## §fEVENTS
 - §f1
 - §f2
----§r
