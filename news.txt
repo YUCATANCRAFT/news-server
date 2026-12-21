@@ -8,6 +8,6 @@ Feliz inicio de semana!
 - Algo cerca del spawn parece haber cambiado, ¿Por que no vas y hechas un vistazo?
 
 ## Social
-- Los mensajes de muerte han sido removidos.
+- Los mensajes de muerte han sido removidos
 
-- Ahora cuando alguien muere un trueno sonará de manera global.
+- Ahora cuando alguien muere un se esuchará un trueno
