@@ -10,4 +10,4 @@ Feliz inicio de semana!
 ## Social
 - Los mensajes de muerte han sido removidos
 
-- Ahora cuando alguien muere un se esuchará un trueno
+- Ahora cuando alguien muere se esuchará un trueno
