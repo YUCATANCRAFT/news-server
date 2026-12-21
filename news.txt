@@ -1,25 +1,13 @@
-# YUCATANCRAFT 2 - 20/12/26
-Feliz primer día de YUCATANCRAFT 2!
+# YUCATANCRAFT 2 - 21/12/26
+Feliz inicio de semana!
 
 --------------------------------
 ### ¡Cambios importantes!
-## Encantamientos
-- Los aldeanos de la profesión Librarian no ofreceran libros encantados.
 
-- La Mesa de Encantamiento ha sido removida.
-
-- La mesa de infusión (Infusion Table) funciona como su reemplazo.
-
-- Se pueden obtener algunos libros encantados mediante el Wandering Trader y las Wanderer's Mystery Box.
-
-- Los otros metodos de obtener libros encantados se mantienen (Estructuras, pesca, bartering, etc.)
-
-## Nether
-- El Nether ahora es 1:1 al Overworld en lugar de 1:8.
+## ???
+- Algo cerca del spawn parece haber cambiado, ¿Por que no vas y hechas un vistazo?
 
 ## Social
-- La player list (TAB) ha sido desabilitada.
+- Los mensajes de muerte han sido removidos.
 
-- Cuando un jugador se une a la partida y esta lejos tuyo aparecera como ''??? has joined the game''
-
-- Hay objetos cuya función es hacerte invisible en la locator bar y para ocutar tu nametag.
+- Ahora cuando alguien muere un trueno sonará de manera global.
