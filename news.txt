@@ -4,9 +4,6 @@ Feliz Navidad!
 --------------------------------
 ### ¡Cambios importantes!
 
-## Mods
-- Se ha añadido el mod ''Frapple''
-
 ## Gameplay
 - Las mochilas ahora se pueden desequipar con objetos dentro.
 
